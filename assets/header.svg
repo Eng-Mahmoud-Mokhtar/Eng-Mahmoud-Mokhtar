@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Mahmoud Mokhtar — Flutter Developer and FastAPI Backend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Mahmoud Mokhtar">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070B14"/>
@@ -141,7 +141,7 @@
         </g>
       </g>
 
-      <text x="60" y="328" font-size="15" fill="#64748B" opacity="0">Mobile · Web · Backend · AI  —  always learning, always shipping
+      <text x="60" y="328" font-size="15" fill="#64748B" opacity="0">Flutter · FastAPI · Python · Web  |  Based in Egypt
         <animate attributeName="opacity" from="0" to="1" begin="2.1s" dur="0.8s" fill="freeze"/>
       </text>
     </g>
