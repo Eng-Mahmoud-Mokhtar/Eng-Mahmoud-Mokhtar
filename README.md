@@ -1,106 +1,177 @@
-<div align="center">👋 Hi, I'm Mahmoud Mokhtar
-Flutter Developer | Python Backend Developer (FastAPI) | BSc in Artificial Intelligence
-<p align="center" style="max-width: 700px; margin: 8px auto 12px auto; line-height:1.5;">
-Mobile and backend developer with <strong>3+ years of experience</strong> building and shipping production applications with Flutter and Dart, and developing REST APIs using Python, FastAPI, PostgreSQL, and MySQL.<br>
-Experienced in building full-stack products end to end, integrating AI-powered features, and delivering secure, scalable applications.
-</p><p align="center" style="margin:12px 0;"><a href="https://wa.me/201017900067" target="_blank" style="margin:0 8px;">
-  <img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&logoWidth=30" />
-</a><a href="https://www.linkedin.com/in/mahmoud-mokhtar-817836436/" target="_blank" style="margin:0 8px;">
-  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=30" />
-</a><a href="mailto:Mahmoudmokhtar2001@gmail.com" target="_blank" style="margin:0 8px;">
-  <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&logoWidth=30" />
-</a><a href="https://github.com/Eng-Mahmoud-Mokhtar" target="_blank" style="margin:0 8px;">
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&logoWidth=30" />
-</a></p>10th of Ramadan City, Sharqia, Egypt · +20 101 790 0067
-</div>🚀 Flutter & Mobile Skills
-<div align="center" style="display:flex; flex-wrap: wrap; gap: 12px; justify-content:center;"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/State_Management-Bloc%2FCubit%2FProvider%2FGetX-000000?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Cloud_Firestore-FFA000?style=for-the-badge&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo= sqlalchemy&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Architecture-Clean%20Architecture%2FMVVM%2FRepository-6A1B9A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Auth-JWT%2FOTP-555555?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Testing-Unit%2FIntegration-0288D1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CI%2FCD-GitHub_Actions-24292F?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Animations-Lottie%2FRive-F57C00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-<img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
-<img src="https://img.shields.io/badge/Desktop-607D8B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Tools-Git%2FGitHub%2FPostman%2FFigma-333333?style=for-the-badge" /></div>💡 Why Companies Choose Me
-<div align="center"><table>
+<a href="https://mahmoudmokhtar.online/">
+  <img src="assets/header.svg" width="100%" alt="Mahmoud Mokhtar — I build mobile apps, websites, APIs and AI-powered products" />
+</a>
+
+<div align="center">
+
+<a href="https://mahmoudmokhtar.online/"><img src="https://img.shields.io/badge/Visit_my_portfolio-mahmoudmokhtar.online-0B1A33?style=for-the-badge&logo=googlechrome&logoColor=54C5F8" /></a>
+<a href="mailto:Mahmoudmokhtar2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/mahmoud-mokhtar-817836436/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://wa.me/201017900067"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+
+</div>
+
+<br>
+
+## 👨‍💻 About me
+
+I turn ideas into products people actually use — **the app in your hand, the website in your browser, and the server behind both.**
+
+I graduated in **Artificial Intelligence** with a grade of **Very Good**, and I've spent the last 3+ years building real things with what I learned: mobile apps for clients across Egypt and the Levant, websites, REST APIs, and AI features like food and skin-image recognition running inside live apps.
+
+I care about clean code that stays easy to change, interfaces that feel smooth, and shipping — an idea isn't done until it's in users' hands.
+
+And I'm not done growing. Every project teaches me something new, and I keep pushing further into backend architecture and AI. 🚀
+
+<img src="assets/divider.svg" width="100%" />
+
+## ✨ What I can build for you
+
+<table>
 <tr>
-<td width="33%" align="center" style="padding: 12px;">
-<h3>🏗️ Clean & Maintainable</h3>
-Clean Architecture, SOLID principles & scalable code
+<td width="50%" valign="top">
+
+### 📱 Mobile apps
+Beautiful, fast apps for **Android, iOS and Desktop** from one Flutter codebase — with maps, payments, notifications, biometrics, offline mode and multiple languages.
+
 </td>
-<td width="33%" align="center" style="padding: 12px;">
-<h3>⚡ High Performance</h3>
-Optimized mobile apps and efficient API integration
-</td>
-<td width="33%" align="center" style="padding: 12px;">
-<h3>🤖 AI & ML Features</h3>
-AI-powered image recognition and smart app features
+<td width="50%" valign="top">
+
+### 🌐 Websites
+Modern, responsive websites and landing pages built with **TypeScript, Tailwind and HTML/CSS** — like the [portfolio](https://mahmoudmokhtar.online/) you can visit right now.
+
 </td>
 </tr>
 <tr>
-<td width="33%" align="center" style="padding: 12px;">
-<h3>👥 Team Leadership</h3>
-Team coordination, mentoring & code reviews
+<td width="50%" valign="top">
+
+### ⚙️ Backends & APIs
+Secure REST APIs with **Python & FastAPI**: login with JWT & OTP, well-designed **PostgreSQL / MySQL** databases, and clear Swagger docs.
+
 </td>
-<td width="33%" align="center" style="padding: 12px;">
-<h3>🚀 End-to-End Delivery</h3>
-Mobile apps, backend APIs, databases & publishing
-</td>
-<td width="33%" align="center" style="padding: 12px;">
-<h3>🎨 Pixel Perfect UI</h3>
-Responsive interfaces and design-accurate implementation
+<td width="50%" valign="top">
+
+### 🤖 AI features
+Smart features that make an app stand out: **image recognition, food recognition and chat assistants**, built on my AI degree.
+
 </td>
 </tr>
-</table></div>💼 Work Experience
-Flutter Developer — Comma
-Egypt | Aug 2025 – Present
-- Develop and optimize Flutter applications integrated with REST APIs.
-- Improve application performance and resolve critical bugs.
-- Collaborate with backend and design teams to deliver features and stable releases.
-Team Lead – Flutter Development — Trend Social
-Egypt | Oct 2023 – Apr 2025
-- Led a Flutter development team delivering scalable, high-performance applications for multiple clients.
-- Improved UI/UX and application performance.
-- Reviewed code and established Clean Architecture and state-management standards.
-Flutter Developer & Python Backend Developer — Freelance
-Remote
-- Build custom mobile applications and Python FastAPI backends tailored to client requirements.
-- Develop complete solutions, including APIs, database integration, authentication, and AI-driven features.
-- Publish and maintain applications on Google Play, including signing, release builds, internal and closed testing tracks, store listings, and policy compliance.
-🧩 Featured Projects
-- HULK FITNESS — Full-stack fitness and nutrition platform built with Flutter, FastAPI, and PostgreSQL, featuring AI-powered food recognition.
-- Manarah — Islamic application featuring an offline Quran reader, Azkar, prayer tracking, Qibla direction, and Adhan notifications.
-- YIACO — Car parking application with valet pickup and return, barcode-based identification, and real-time updates.
-- OEMDOC — Automotive platform for Syria, Lebanon, and Jordan, supporting vehicle checks by chassis number, parts trading, and deliveries.
-- Kayan — Sports application for booking football fields, organizing challenges, and discovering gyms, trainers, and swimming pools.
-- Building Knowledge — Real estate application for property listings, buying and selling, and flexible listing subscriptions.
-- Tawq Al-Najah — E-commerce platform with product listings, order tracking, and sales management.
-- Skin Scan Tech — Medical application that analyzes skin images and provides diagnosis and treatment support, with chatbot functionality.
-- Lumpy Skin Disease — Application that helps veterinarians and livestock owners detect and monitor animal skin diseases.
-- WorkZone — Biometric attendance application for employee check-in and check-out within designated company locations.
-- BioLock — Application for securing personal data using fingerprint or face verification.
-- Cashier — Desktop café management system for sales, orders, table status, printing, and order tracking.
-- Tamanena — Islamic application featuring Quran, Duas, Tasbih, Azkar, and location-based prayer times.
-- MoviesApp — Application for exploring movies and series with smart search, streaming, and download features.
-🎓 Education
-B.Sc. in Artificial Intelligence
-Faculty of Artificial Intelligence, Kafr El Sheikh University
-2020 – 2024 | Grade: Very Good
-🌍 Languages & Soft Skills
-- Languages: Arabic (Native), English (Intermediate)
-- Soft Skills: Team Leadership, Problem Solving, Communication, Teamwork
-<div align="center" style="margin-top:30px;">
-<sub>Last updated: December 2026 | Built with 💙 using Flutter & Python</sub>
+<tr>
+<td colspan="2" valign="top" align="center">
+
+### 🚀 From code to Google Play
+I take apps all the way to the store: release builds, app signing, testing tracks with real testers, store listings and policy compliance.
+<br><br>
+<a href="https://play.google.com/store/apps/details?id=com.mahmoudmokhtar.mytasks"><img src="https://img.shields.io/badge/See_my_app_live_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🧩 Things I've built
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Eng-Mahmoud-Mokhtar/Hulk_Gym"><img src="https://mahmoudmokhtar.online/assets/img/hulk-fitness.webp" height="170" alt="HULK FITNESS" /></a>
+<h4>🏋️ HULK FITNESS</h4>
+<sub>A fitness &amp; nutrition platform I built entirely myself — app, API, database — that recognizes food from a photo.</sub><br><br>
+<code>Flutter</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>AI</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/oemdoc.webp" height="170" alt="OEMDOC" /></a>
+<h4>🚗 OEMDOC</h4>
+<sub>A car marketplace for Syria, Lebanon &amp; Jordan: check any car by chassis number, trade parts, track deliveries.</sub><br><br>
+<code>Flutter</code> <code>Firebase</code> <code>REST API</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Eng-Mahmoud-Mokhtar/YIACO"><img src="https://mahmoudmokhtar.online/assets/img/yiaco.webp" height="170" alt="YIACO" /></a>
+<h4>🅿️ YIACO</h4>
+<sub>Valet parking in a tap — separate apps for customers and drivers, barcode check-in and live updates.</sub><br><br>
+<code>Flutter</code> <code>Google Maps</code> <code>Payments</code>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Eng-Mahmoud-Mokhtar/KAYAN"><img src="https://mahmoudmokhtar.online/assets/img/kayan-manager.webp" height="170" alt="Kayan & Manager" /></a>
+<h4>⚽ Kayan &amp; Manager</h4>
+<sub>Book a football field, start a challenge, find a gym — plus a companion app for venues to run their business.</sub><br><br>
+<code>Flutter</code> <code>MVVM</code> <code>Payments</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Eng-Mahmoud-Mokhtar/Skin-Scan-Tech"><img src="https://mahmoudmokhtar.online/assets/img/skin-scan-tech.webp" height="170" alt="Skin Scan Tech" /></a>
+<h4>🩺 Skin Scan Tech</h4>
+<sub>Take a photo of your skin and get an AI-assisted analysis, with a chatbot to answer questions.</sub><br><br>
+<code>Flutter</code> <code>Firebase</code> <code>AI</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/Eng-Mahmoud-Mokhtar/Manarah"><img src="https://mahmoudmokhtar.online/assets/img/manarah.webp" height="170" alt="Manarah" /></a>
+<h4>🕌 Manarah</h4>
+<sub>Quran offline, recitations, Azkar, prayer times, Qibla and Adhan — all in one calm, beautiful app.</sub><br><br>
+<code>Flutter</code> <code>Kotlin</code> <code>SQLite</code>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📱 More apps</b></summary>
+<br>
+
+| App | What it does |
+|---|---|
+| 🏠 [**Building Knowledge**](https://github.com/Eng-Mahmoud-Mokhtar/Building_knowledge) | Buy, sell and list properties, with monthly or yearly subscriptions |
+| 🏡 [**Aqark**](https://github.com/Eng-Mahmoud-Mokhtar/Aqark) | Real-estate app connecting buyers with brokers, contractors and designers |
+| 🛒 [**Tawq Al-Najah**](https://github.com/Eng-Mahmoud-Mokhtar/Tawq_najah) | Multi-vendor marketplace for shops, vendors and charities |
+| 🐄 **Lumpy Skin Disease** | AI-assisted app that helps vets spot skin disease in cattle early |
+| 📍 **WorkZone** | Biometric attendance that only works inside company locations |
+| 🔐 [**BioLock**](https://github.com/Eng-Mahmoud-Mokhtar/BioLock) | Locks personal data behind fingerprint or face verification |
+| ☕ **Cashier** | Desktop point-of-sale for cafés: orders, tables, sales, receipts |
+| 📿 [**Tamanena**](https://github.com/Eng-Mahmoud-Mokhtar/Tamanena) | Quran text &amp; audio, prayer times, Hadith and Azkar |
+| 🎬 [**MoviesApp**](https://github.com/Eng-Mahmoud-Mokhtar/MoviesApp) | Explore, stream and download movies and series |
+
+</details>
+
+### 🌐 Websites
+
+| Website | Built with |
+|---|---|
+| 🧑‍💻 [**My Portfolio**](https://mahmoudmokhtar.online/) — live | HTML · CSS · JavaScript |
+| 🚘 [**ElMokhtar Motors**](https://github.com/Eng-Mahmoud-Mokhtar/ElMokhtar_Motors) | TypeScript |
+| 🏛️ [**Riyad Al-Andalus**](https://github.com/Eng-Mahmoud-Mokhtar/riyad-al-andalus) | TypeScript · Tailwind · Vite |
+| 🛍️ [**Tawq Al-Najah Web**](https://github.com/Eng-Mahmoud-Mokhtar/Tawqnajah) | HTML · CSS |
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🛠️ My toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,firebase,python,fastapi,postgres,mysql,sqlite&perline=9" /><br>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,vite,git,github,postman,figma,vscode,androidstudio&perline=12" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🐍 Always building
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eng-Mahmoud-Mokhtar/Eng-Mahmoud-Mokhtar/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Eng-Mahmoud-Mokhtar/Eng-Mahmoud-Mokhtar/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Eng-Mahmoud-Mokhtar/Eng-Mahmoud-Mokhtar/output/github-snake.svg" width="100%" />
+</picture>
+
+<div align="center">
+
+<br>
+
+### 💬 Have an idea? Let's build it together.
+
+<a href="mailto:Mahmoudmokhtar2001@gmail.com"><img src="https://img.shields.io/badge/Mahmoudmokhtar2001@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://wa.me/201017900067"><img src="https://img.shields.io/badge/Chat_on_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+
+<sub>📍 Egypt · working with clients and teams everywhere</sub>
+
 </div>
