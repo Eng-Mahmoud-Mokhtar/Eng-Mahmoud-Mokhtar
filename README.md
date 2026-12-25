@@ -14,6 +14,10 @@
 
 <br>
 
+> [!NOTE]
+> **🔒 Most of my repositories are private.**<br>
+> They hold the code of client projects and of my own business, so I keep them private to protect privacy and business data. The public repositories are only a small part of my work. You can see the rest here: [live apps and websites](#live-now), [all projects](#more-projects) and [my portfolio](https://mahmoudmokhtar.online/).
+
 ## About me
 
 Hi, I'm Mahmoud, a full-stack mobile developer. I studied Artificial Intelligence at Kafr El Sheikh University and graduated with a Very Good grade in 2024.
