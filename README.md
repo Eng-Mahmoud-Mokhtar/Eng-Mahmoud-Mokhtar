@@ -22,7 +22,7 @@ Most of my work is mobile apps with Flutter. Over the last 3 years I've worked o
 
 I also build the backend side with Python and FastAPI. HULK FITNESS is my own business, and I built all of it myself: the app, the admin dashboard, the backend, the billing and the AI features.
 
-I publish and maintain my apps on Google Play myself, and I build websites too.
+I publish and maintain my apps on Google Play myself, I build websites, and I take care of the hosting: VPS, domains and deployment.
 
 <img src="assets/divider.svg" width="100%" />
 
@@ -74,6 +74,7 @@ I publish and maintain my apps on Google Play myself, and I build websites too.
 <sub>Python, FastAPI, MySQL</sub>
 
 - REST API with SQLAlchemy
+- Hosted on a VPS
 - JWT and OTP login
 - Rate limiting
 - Google Play Billing for Prime subscriptions
@@ -232,10 +233,16 @@ Image recognition, food recognition and chatbots connected to the app and the AP
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 **🚀 Google Play**<br>
 I handle the release myself: signed builds, internal and closed testing, subscriptions, store listing and policy checks.
+
+</td>
+<td width="50%" valign="top">
+
+**🌐 Servers and domains**<br>
+I deploy backends on a VPS, and move and connect domains. [My portfolio](https://mahmoudmokhtar.online/) and [Shakalista](https://shakalista.com/) are live on Hostinger, each on its own domain.
 
 </td>
 </tr>
