@@ -4,7 +4,8 @@
 
 <div align="center">
 
-<a href="https://mahmoudmokhtar.online/"><img src="https://img.shields.io/badge/Portfolio-mahmoudmokhtar.online-0B1A33?style=for-the-badge&logo=googlechrome&logoColor=54C5F8" /></a>
+<a href="https://mahmoudmokhtar.online/"><img src="https://img.shields.io/badge/Portfolio-mahmoudmokhtar.online-0B1A33?style=for-the-badge&logo=googlechrome&logoColor=54C5F8" alt="Portfolio" /></a>
+<a href="https://github.com/Eng-Mahmoud-Mokhtar/Eng-Mahmoud-Mokhtar/blob/main/assets/Mahmoud_Mokhtar_CV%201.pdf"><img src="https://img.shields.io/badge/My_CV-7C3AED?style=for-the-badge&logo=readme&logoColor=white" alt="My CV" /></a>
 <a href="mailto:Mahmoudmokhtar2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/mahmoud-mokhtar-817836436/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://wa.me/201017900067"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
@@ -15,15 +16,187 @@
 
 ## About me
 
-Hi, I'm Mahmoud. I studied Artificial Intelligence at Kafr El Sheikh University and graduated with a Very Good grade in 2024.
+Hi, I'm Mahmoud, a full-stack mobile developer. I studied Artificial Intelligence at Kafr El Sheikh University and graduated with a Very Good grade in 2024.
 
-Most of my work is mobile apps with Flutter. Over the last 3 years I've worked on apps for clients in Egypt, Syria, Lebanon and Jordan: car marketplaces, valet parking, sports booking, real estate, e-commerce and Islamic apps.
+Most of my work is mobile apps with Flutter. Over the last 3 years I've worked on apps for clients in Egypt, Syria, Lebanon and Jordan: car marketplaces, valet parking, sports booking, real estate, e-commerce and Islamic apps. I work as a Flutter developer at Comma, and before that I led a Flutter team of 5+ developers at Trend Social.
 
-Lately I've been doing the backend side too, with Python and FastAPI. HULK FITNESS was the first project I built completely on my own: the app, the API, the database, and the food recognition feature.
+I also build the backend side with Python and FastAPI. HULK FITNESS is my own business, and I built all of it myself: the app, the admin dashboard, the backend, the billing and the AI features.
 
-I also build websites, and I publish and maintain apps on Google Play myself.
+I publish and maintain my apps on Google Play myself, and I build websites too.
 
-I'm still learning every day, and right now I'm focusing more on backend work and on using AI inside real apps.
+<img src="assets/divider.svg" width="100%" />
+
+## HULK FITNESS
+
+<div align="center">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/hulk-fitness.webp?v=2" width="640" alt="HULK FITNESS mobile app and admin dashboard" /></a>
+<br><br>
+<b>My own fitness coaching business. Coming soon on Google Play.</b>
+<br><br>
+<code>Flutter</code> <code>Flutter Web</code> <code>Python</code> <code>FastAPI</code> <code>MySQL</code> <code>SQLAlchemy</code> <code>Google Play Billing</code> <code>AI</code>
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**📱 Mobile app**<br>
+<sub>Flutter</sub>
+
+- Daily calories and macros (BMR / TDEE)
+- AI food recognition and meal logging
+- Workout and nutrition plans built by the coach
+- Smart training engine
+- Progress reports
+- Referrals
+- Arabic and English
+
+</td>
+<td width="33%" valign="top">
+
+**🖥️ Admin dashboard**<br>
+<sub>Flutter Web</sub>
+
+- Users and memberships
+- Revenue and finance reports
+- Analytics
+- Ads, referrals and rewards
+- AI settings
+- Feature access and app content
+- System health
+
+</td>
+<td width="33%" valign="top">
+
+**⚙️ Server**<br>
+<sub>Python, FastAPI, MySQL</sub>
+
+- REST API with SQLAlchemy
+- JWT and OTP login
+- Rate limiting
+- Google Play Billing for Prime subscriptions
+- Memberships verified on the server
+- Offline-first sync between devices
+- Automated tests
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" />
+
+## Live now
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://play.google.com/store/apps/details?id=com.mahmoud.manarah2"><img src="https://mahmoudmokhtar.online/assets/img/manarah.webp?v=2" width="154" alt="Manarah" /></a>
+<h4>Manarah</h4>
+<sub>Islamic app with offline Quran, recitations, Azkar, prayer times, Qibla and native Adhan alerts.</sub><br><br>
+<code>Flutter</code> <code>Kotlin</code> <code>SQLite</code><br><br>
+<a href="https://play.google.com/store/apps/details?id=com.mahmoud.manarah2"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://play.google.com/store/apps/details?id=com.mahmoudmokhtar.mytasks"><img src="https://mahmoudmokhtar.online/assets/img/my-tasks.webp?v=2" width="185" alt="My Tasks" /></a>
+<h4>My Tasks</h4>
+<sub>Daily task manager with a daily goal tracker and light and dark themes. No ads and no account needed.</sub><br><br>
+<code>Flutter</code> <code>Material 3</code><br><br>
+<a href="https://play.google.com/store/apps/details?id=com.mahmoudmokhtar.mytasks"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://shakalista.com/"><img src="https://mahmoudmokhtar.online/assets/img/shakalista.webp?v=2" width="185" alt="Shakalista" /></a>
+<h4>Shakalista</h4>
+<sub>Travel and crafts website in Arabic and English, with an interactive map of Egypt and WhatsApp booking.</sub><br><br>
+<code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
+<a href="https://shakalista.com/"><img src="https://img.shields.io/badge/Visit_website-8A6D2F?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit website" /></a>
+</td>
+</tr>
+</table>
+
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://www.elwatannews.com/news/details/7436544"><img src="https://raw.githubusercontent.com/Eng-Mahmoud-Mokhtar/Portfolio/main/assets/img/skin-scan-tech.webp" width="119" alt="Skin Scan Tech" /></a>
+<h4>Skin Scan Tech</h4>
+<sub>Graduation project. It analyzes skin photos with AI and has a medical chatbot. I built the Flutter app. Featured in El Watan and Vetogate.</sub><br><br>
+<code>Flutter</code> <code>Firebase</code> <code>AI</code><br><br>
+<a href="https://www.elwatannews.com/news/details/7436544"><img src="https://img.shields.io/badge/El_Watan_%7C_%D8%A7%D9%84%D9%88%D8%B7%D9%86-B71C1C?style=flat-square" alt="El Watan | الوطن" /></a> <a href="https://www.vetogate.com/5185137"><img src="https://img.shields.io/badge/Vetogate_%7C_%D9%81%D9%8A%D8%AA%D9%88-1F4E79?style=flat-square" alt="Vetogate | فيتو" /></a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/oemdoc.webp?v=2" width="185" alt="OEMDOC" /></a>
+<h4>OEMDOC</h4>
+<sub>Car spare parts marketplace for Syria, Lebanon and Jordan. Check a car by its chassis number, trade parts and track deliveries.</sub><br><br>
+<code>Flutter</code> <code>Firebase</code> <code>REST API</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/tawq-alnajah.webp?v=2" width="185" alt="Tawq Al-Najah" /></a>
+<h4>Tawq Al-Najah</h4>
+<sub>Marketplace for vendors, shops and charities, with inventory, orders and online payments.</sub><br><br>
+<code>Flutter</code> <code>Bloc / Cubit</code>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/kayan-manager.webp?v=2" width="158" alt="Kayan &amp; Manager" /></a>
+<h4>Kayan &amp; Manager</h4>
+<sub>Book football fields, gyms and trainers. The Manager app is for the business owners: products, sales and ads.</sub><br><br>
+<code>Flutter</code> <code>MVVM</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/yiaco.webp?v=2" width="158" alt="YIACO" /></a>
+<h4>YIACO</h4>
+<sub>Valet parking with a customer app and a driver app, barcode car tracking and real-time status updates.</sub><br><br>
+<code>Flutter</code> <code>Bloc / Cubit</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/bk-real-estate.webp?v=2" width="130" alt="Building Knowledge (BK)" /></a>
+<h4>Building Knowledge (BK)</h4>
+<sub>Real estate app that connects customers with brokers, contractors, designers and engineers.</sub><br><br>
+<code>Flutter</code> <code>MVVM</code>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/cashier.webp?v=2" width="185" alt="Cashier" /></a>
+<h4>Cashier</h4>
+<sub>Desktop POS system for a café: orders, tables, shifts, inventory, receipts and sales reports.</sub><br><br>
+<code>Flutter Desktop</code> <code>GetX</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/tamanena.webp?v=2" width="98" alt="Tamanena" /></a>
+<h4>Tamanena</h4>
+<sub>Islamic app with Quran text and audio, location-based prayer times, Hadith, Azkar and Tasbih.</sub><br><br>
+<code>Flutter</code> <code>REST API</code>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/lumpy-skin.webp?v=2" width="185" alt="Lumpy Skin Disease" /></a>
+<h4>Lumpy Skin Disease</h4>
+<sub>Graduation project. Helps vets and farmers detect Lumpy Skin Disease in cattle from photos.</sub><br><br>
+<code>Flutter</code> <code>Firebase</code> <code>AI</code>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Other apps and websites</b></summary>
+<br>
+
+| Project | About |
+|---|---|
+| Aqark | Real estate app with brokers, contractors and designers |
+| WorkZone | Fingerprint attendance that only works inside the company location |
+| BioLock | Locks personal data behind fingerprint or face ID |
+| MoviesApp | Browse, watch and download movies and series |
+| [My portfolio](https://mahmoudmokhtar.online/) | Website with HTML, CSS and JavaScript |
+| [ElMokhtar Motors](https://github.com/Eng-Mahmoud-Mokhtar/ElMokhtar_Motors) | Website with TypeScript |
+| [Riyad Al-Andalus](https://github.com/Eng-Mahmoud-Mokhtar/riyad-al-andalus) | Website with TypeScript, Tailwind and Vite |
+| [Tawq Al-Najah website](https://github.com/Eng-Mahmoud-Mokhtar/Tawqnajah) | Website with HTML and CSS |
+
+</details>
 
 <img src="assets/divider.svg" width="100%" />
 
@@ -39,16 +212,16 @@ Flutter apps for Android, iOS and desktop. I usually use Bloc/Cubit with Clean A
 </td>
 <td width="50%" valign="top">
 
-**🌐 Websites**<br>
-Responsive websites with TypeScript, Tailwind, HTML and CSS. My [portfolio](https://mahmoudmokhtar.online/) is one of them.
+**⚙️ Backend**<br>
+REST APIs with FastAPI, SQLAlchemy and MySQL or PostgreSQL, with JWT and OTP login and Swagger docs.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**⚙️ Backend**<br>
-REST APIs with FastAPI, SQLAlchemy and PostgreSQL or MySQL, with JWT and OTP login and Swagger docs.
+**🖥️ Dashboards and websites**<br>
+Admin dashboards with Flutter Web, and responsive websites with HTML, CSS, JavaScript, TypeScript and Tailwind.
 
 </td>
 <td width="50%" valign="top">
@@ -62,86 +235,11 @@ Image recognition, food recognition and chatbots connected to the app and the AP
 <td colspan="2" valign="top">
 
 **🚀 Google Play**<br>
-I handle the release myself: signed builds, internal and closed testing, store listing and policy checks.
-<a href="https://play.google.com/store/apps/details?id=com.mahmoudmokhtar.mytasks">Here's one of my apps on Google Play.</a>
+I handle the release myself: signed builds, internal and closed testing, subscriptions, store listing and policy checks.
 
 </td>
 </tr>
 </table>
-
-<img src="assets/divider.svg" width="100%" />
-
-## Projects
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/Eng-Mahmoud-Mokhtar/Hulk_Gym"><img src="https://mahmoudmokhtar.online/assets/img/hulk-fitness.webp" height="170" alt="HULK FITNESS" /></a>
-<h4>HULK FITNESS</h4>
-<sub>Fitness and nutrition app. I built the app, the API and the database, and it can recognize food from a photo.</sub><br><br>
-<code>Flutter</code> <code>FastAPI</code> <code>PostgreSQL</code>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://mahmoudmokhtar.online/#projects"><img src="https://mahmoudmokhtar.online/assets/img/oemdoc.webp" height="170" alt="OEMDOC" /></a>
-<h4>OEMDOC</h4>
-<sub>Car app for Syria, Lebanon and Jordan. Check a car by its chassis number, buy and sell parts, track deliveries.</sub><br><br>
-<code>Flutter</code> <code>Firebase</code> <code>REST API</code>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/Eng-Mahmoud-Mokhtar/YIACO"><img src="https://mahmoudmokhtar.online/assets/img/yiaco.webp" height="170" alt="YIACO" /></a>
-<h4>YIACO</h4>
-<sub>Valet parking with two apps, one for customers and one for drivers, using barcodes to identify cars.</sub><br><br>
-<code>Flutter</code> <code>Google Maps</code>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/Eng-Mahmoud-Mokhtar/KAYAN"><img src="https://mahmoudmokhtar.online/assets/img/kayan-manager.webp" height="170" alt="Kayan and Manager" /></a>
-<h4>Kayan &amp; Manager</h4>
-<sub>Book football fields, join challenges and find gyms. The Manager app is for the gym and field owners.</sub><br><br>
-<code>Flutter</code> <code>MVVM</code>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/Eng-Mahmoud-Mokhtar/Skin-Scan-Tech"><img src="https://mahmoudmokhtar.online/assets/img/skin-scan-tech.webp" height="170" alt="Skin Scan Tech" /></a>
-<h4>Skin Scan Tech</h4>
-<sub>My graduation project. It analyzes skin photos with AI and has a chatbot. I built the Flutter app.</sub><br><br>
-<code>Flutter</code> <code>Firebase</code> <code>AI</code>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/Eng-Mahmoud-Mokhtar/Manarah"><img src="https://mahmoudmokhtar.online/assets/img/manarah.webp" height="170" alt="Manarah" /></a>
-<h4>Manarah</h4>
-<sub>Islamic app with offline Quran, recitations, Azkar, prayer times, Qibla and Adhan.</sub><br><br>
-<code>Flutter</code> <code>Kotlin</code> <code>SQLite</code>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>More apps</b></summary>
-<br>
-
-| App | About |
-|---|---|
-| [Building Knowledge](https://github.com/Eng-Mahmoud-Mokhtar/Building_knowledge) | Real estate listings with monthly and yearly subscriptions |
-| [Aqark](https://github.com/Eng-Mahmoud-Mokhtar/Aqark) | Real estate app with brokers, contractors and designers |
-| [Tawq Al-Najah](https://github.com/Eng-Mahmoud-Mokhtar/Tawq_najah) | Marketplace for vendors, shops and charities |
-| Lumpy Skin Disease | Helps vets detect skin disease in cattle |
-| WorkZone | Fingerprint attendance that only works inside the company location |
-| [BioLock](https://github.com/Eng-Mahmoud-Mokhtar/BioLock) | Locks personal data behind fingerprint or face ID |
-| Cashier | Desktop cashier system for cafés |
-| [Tamanena](https://github.com/Eng-Mahmoud-Mokhtar/Tamanena) | Quran, prayer times, Hadith and Azkar |
-| [MoviesApp](https://github.com/Eng-Mahmoud-Mokhtar/MoviesApp) | Browse, watch and download movies and series |
-
-</details>
-
-### Websites
-
-| Website | Stack |
-|---|---|
-| [My portfolio](https://mahmoudmokhtar.online/) (live) | HTML, CSS, JavaScript |
-| [ElMokhtar Motors](https://github.com/Eng-Mahmoud-Mokhtar/ElMokhtar_Motors) | TypeScript |
-| [Riyad Al-Andalus](https://github.com/Eng-Mahmoud-Mokhtar/riyad-al-andalus) | TypeScript, Tailwind, Vite |
-| [Tawq Al-Najah](https://github.com/Eng-Mahmoud-Mokhtar/Tawqnajah) | HTML, CSS |
 
 <img src="assets/divider.svg" width="100%" />
 
